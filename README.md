@@ -1,4 +1,4 @@
-# Active Directory Enterprise Lab
+# Hybrid Active Directory Lab
 
 A hybrid enterprise homelab built using Hyper-V, Windows Server 2025, Windows 11 Enterprise, Ubuntu Server, Active Directory Domain Services, and Microsoft Entra ID.
 
