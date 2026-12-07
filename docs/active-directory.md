@@ -29,7 +29,7 @@ Active Directory is used to centrally manage users, computers, and security grou
 
 ## Configuration
 - Created departmental OUs for IT, HR, Finance, and Management.
-- Created domain users using PowerShell and a CSV file.
+- Created domain users using PowerShell and a CSV file (see [AD User Lifecycle Automation](https://github.com/seyi8k/ad-user-lifecycle-automation)).
 - Implemented security groups to manage departmental access.
 - Created a `HybridSync` OU to scope Microsoft Entra Cloud Sync to test accounts only.
 - Created access groups for Remote Desktop on workstations and SSH on the Linux server.

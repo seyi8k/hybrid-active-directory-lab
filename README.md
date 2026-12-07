@@ -60,7 +60,7 @@ flowchart TD
 - Organizational Units, users, and security groups
 - Group Policy and workstation configuration
 - SMB file sharing and NTFS permissions
-- User provisioning with PowerShell scripts
+- User provisioning with PowerShell ([separate repo](https://github.com/seyi8k/ad-user-lifecycle-automation))
 - Hyper-V virtual networking and NAT
 - Ubuntu Server Active Directory integration
 - Microsoft Entra Cloud Sync
@@ -88,11 +88,7 @@ See [File Services](./docs/file-services.md) for the full permission design.
 
 ## PowerShell Automation
 
-PowerShell scripts are used to automate common administration tasks.
-
-[`New-ADUsersFromCsv.ps1`](./scripts/powershell/New-ADUsersFromCsv.ps1) provisions users into their department OUs from fictional CSV data stored in [`data/users.csv`](./data/users.csv).
-
-Run it from the repository root: `.\scripts\powershell\New-ADUsersFromCsv.ps1`
+Users in this lab were created with PowerShell from a CSV file. The scripts now live in their own repo, [AD User Lifecycle Automation](https://github.com/seyi8k/ad-user-lifecycle-automation), which covers onboarding users from a CSV and reporting on inactive accounts.
 
 ## Documentation
 
